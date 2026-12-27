@@ -33,3 +33,4 @@ keep_vars = true
 # https://developers.cloudflare.com/workers/wrangler/configuration/#pages_build_output_dir
 pages_build_output_dir = "."
 # KV 命名空间绑定在 Cloudflare 仪表板中配置（变量名 KV），不在此文件写 id。
+# 已接入 Cloudflare Workers Builds（office-sync-helper），触发首次构建。
